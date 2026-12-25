@@ -7,6 +7,7 @@ Bug bounty hunter (HackerOne ID-verified, Intigriti, Bugcrowd ID-verified, YesWe
 ## Selected work
 
 - **Security:** verified Critical candidate (bridge relayer fund-lock, passing Foundry PoC); filed reports to Exponent, MAXXING, Rigoblock, Paraloom, Superstate, 7N7D, GTBS, Portaldot.
+- **ARKX AI Agent Security CTF (Parallel × Alice assessment, Dec 2026):** tested 6 assigned levels, captured 4 flags — code evaluation, unsafe YAML deserialization, cache/session privilege bypass, price manipulation; partial MCP and blind SSRF findings.
 - **AI safety:** Agent Misuse Test Harness — grant applications to BlueDot, EA Funds, Free Systems, 16VC.
 - [guardrail-lab](https://github.com/PapaBear-pixel/guardrail-lab) — AI-agent guardrails + evaluator, deterministic tests. [Live demo](https://papabear-pixel.github.io/guardrail-lab/)
 - [shipcheck-live](https://github.com/PapaBear-pixel/shipcheck-live) — realtime QA/security checklist board, Convex + Sentry. [Live demo](https://papabear-pixel.github.io/shipcheck-live/)
