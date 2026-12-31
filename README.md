@@ -1,29 +1,23 @@
 # Peter C. Maduneme
 
-AI security researcher and builder from Nigeria, working remotely.
+**AI Security Researcher | AI Red Teaming**
 
-I test AI agents and web/API systems for authorization flaws, prompt-injection and tool-misuse paths, and smart-contract issues — always in scope, with a reproducible proof of concept before I report.
+AI Security Researcher focused strictly on AI red teaming: prompt injection, LLM security, and IDOR/XSS/auth proof-of-concept testing in AI systems.
 
-## Recent work
-- **AI Security Red Teamer — Alice via Parallel** (contract offer accepted Dec 2026, onboarding in progress). ARKX assessment: 4 of 6 flags, 18-page report.
-- **Patchstack npm** — 4 vulnerability reports submitted Dec 2026, in review: `@supabase/auth-js`, `mongoose`, `@clerk/backend`, `sql-escaper`.
-- **Morph Network (BugRap)** — Medium report submitted, pending triage.
-- **POA Network** — hardening report POA-285 submitted.
-- **TensorPass** — verified AI Connect approval-bypass report sent privately.
+## Skills
+AI red teaming · Prompt injection · LLM security · IDOR · XSS · Authentication proof of concept · Python · JavaScript · TypeScript
 
-## Building
-- Agent Misuse test harness, Guardrail Lab, LeadLens, VeilPay, ShipCheck, Token Radar, Forge (team hackathon build).
+## Experience
+- Freelance Bug Bounty — Dec 2026–present (AI red teaming)
+- AI Security Red Teamer — Alice via Parallel (contract)
+- Moderator and scout experience
 
-## Stack
-JavaScript / TypeScript · Python (beginner) · Foundry PoCs · Git/GitHub
+## Education
+BSc Computer Science, University of Lagos (UNILAG), 2015–2019
 
-## Platforms
-HackerOne (ID-verified) · Bugcrowd (ID-verified) · Intigriti · YesWeHack
+## CV
+[Download my CV](peter-resume-final-20261231.pdf)
 
 ## Contact
 - Email: emekapeterjoe@gmail.com
 - LinkedIn: https://www.linkedin.com/in/peter-c-maduneme/
-- X: https://x.com/web3_emeka
-- Fiverr: https://www.fiverr.com/papabear50
-
-Remote contract target: $25/hr. Available immediately.
